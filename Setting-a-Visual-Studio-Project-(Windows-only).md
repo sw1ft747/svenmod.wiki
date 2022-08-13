@@ -1,5 +1,3 @@
-# Setting a Visual Studio Project (Windows only)
-
 This page shows how to link your project with SvenMod.
 
 First of all, you must have already a created project.
