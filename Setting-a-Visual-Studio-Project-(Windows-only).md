@@ -4,7 +4,7 @@ First of all, you must have already a created project.
 
 ## 1. SvenMod Installation
 
-Clone or download the repository and place it in the folder svenmod (create it) of your project's .
+Clone or download the repository and place it in the folder `svenmod` (create it) of your project's .
 
 You can clone the repo via git:
 `git clone --recurse-submodules https://github.com/sw1ft747/svenmod.git`
@@ -17,7 +17,7 @@ Also, you can just add SvenMod as a submodule:
 In Properties of your solution go to this directory:
 `C/C++ > General`
 
-Add in the field `Additional Include Directories` the directory `svenmod\public`. The directory is the only one that you will use.
+Add in the field `Additional Include Directories` the directory `svenmod\public`. It's the only one directory that you will use.
 
 ## 3. Linking Libraries
 
@@ -30,22 +30,18 @@ After that, go to this directory:
 `Linker > Input`
 
 Add in the field `Additional Dependencies` the libraries below:
-`
-svenmod.lib
-common.lib
-convar.lib
-interface.lib
-`
+* svenmod.lib
+* common.lib
+* convar.lib
+* interface.lib
 
 Note: you may not use the libraries `common.lib convar.lib interface.lib`, but then you need to add these source files to your project:
-`
-svenmod/shared/convar.cpp
-svenmod/shared/features.cpp
-svenmod/shared/global_ifaces.cpp
-svenmod/shared/interface.cpp
-svenmod/shared/messagebuffer.cpp
-svenmod/shared/sys.cpp
-`
+* svenmod/shared/convar.cpp
+* svenmod/shared/features.cpp
+* svenmod/shared/global_ifaces.cpp
+* svenmod/shared/interface.cpp
+* svenmod/shared/messagebuffer.cpp
+* svenmod/shared/sys.cpp
 
 ## 4. Additional Preprocessor Definitions
 
